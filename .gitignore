@@ -1,0 +1,41 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.so
+
+# ── Environment secrets ──
+.env
+.env.local
+.env.*.local
+
+# ── Uploaded PDFs (never commit user data) ──
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+
+# ── ChromaDB vectorstore (rebuilt at runtime) ──
+backend/vectorstore/*
+!backend/vectorstore/.gitkeep
+
+# ── Node / frontend ──
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
